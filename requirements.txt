@@ -1,0 +1,7 @@
+torch>=2.0
+transformers>=4.38
+pandas
+numpy
+scikit-learn
+tqdm
+openpyxl
